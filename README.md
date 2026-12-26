@@ -13,7 +13,7 @@ SSM2C-Net proposes a semi-supervised MRI-to-CT translation framework that integr
 -tqdm, matplotlib
 ```
 
-### If you are seeing this message, it means that we are uploading the checkpoints.
+### If you see this message, it means that we are uploading the checkpoints.
 
 ## Citation
 
