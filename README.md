@@ -2,7 +2,7 @@
 ## Semi-Supervised Disentangled Representation Learning for MRI-to-CT Translation
 ### Authors: Farideh Elahimanesh, Mohammed N. Ashtiani, Fatemeh Daneshfar, Amin Banaei and Ako bartani 
 
-![Alt text](img/SSM2C-Net.png)
+SSM2C-Net proposes a semi-supervised MRI-to-CT translation framework that integrates supervised voxel-level learning from limited paired data with unsupervised feature-level disentanglement from large unpaired samples. 
 
 ## Requirements
 ```
@@ -12,6 +12,8 @@
 -opencv-python
 -tqdm, matplotlib
 ```
+
+### If you are seeing this message, it means that we are uploading the checkpoints.
 
 ## Citation
 
