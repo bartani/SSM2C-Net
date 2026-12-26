@@ -8,11 +8,11 @@ import torchvision.transforms.functional as TF
 import torch
 
 
-paired_path = "D:/datasets/Medical Image/MRI-CT Image Format/dataset/Brain/SSM2C-Net configeration/paired"
-unpaired_path = "D:/datasets/Medical Image/MRI-CT Image Format/dataset/Brain/SSM2C-Net configeration/unpaired"
+paired_path = ".../paired"
+unpaired_path = ".../unpaired"
 
-test_path = "D:/datasets/Medical Image/MRI-CT Image Format/dataset/Brain/test"
-valid_path = "D:/datasets/Medical Image/MRI-CT Image Format/dataset/Brain/valid"
+test_path = ".../test"
+valid_path = ".../valid"
 
 IMAGE_SIZE = 256
 batch_size = 8
