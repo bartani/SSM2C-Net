@@ -12,3 +12,10 @@
 -opencv-python
 -tqdm, matplotlib
 ```
+
+## Citation
+
+The citation information will be included after the published.
+
+## Contacts
+For any inquiries contact Ako Bartani: <a href="mailto:a.bartani@uok.ac.ir">a.bartani [at] uok.ac.ir</a>
